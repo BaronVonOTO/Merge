@@ -1,1 +1,19 @@
-{"name":"Willowmere: The Forgotten Estate","short_name":"Willowmere","start_url":"./","scope":"./","display":"standalone","orientation":"landscape","background_color":"#182d29","theme_color":"#182d29","description":"A cozy estate restoration and merge adventure."}
+{
+  "name": "Willowmere: The Forgotten Estate",
+  "short_name": "Willowmere",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#182d29",
+  "theme_color": "#182d29",
+  "description": "A cozy estate restoration and merge adventure.",
+  "icons": [
+    {
+      "src": "./assets/icon/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
