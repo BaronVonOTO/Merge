@@ -4,7 +4,7 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "landscape",
+  "orientation": "any",
   "background_color": "#182d29",
   "theme_color": "#182d29",
   "description": "A cozy estate restoration and merge adventure.",
